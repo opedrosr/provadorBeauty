@@ -6,7 +6,7 @@
   "scripts": {
     "postinstall": "node scripts/copiar-wasm.mjs",
     "dev": "vite --host",
-    "build": "tsc --noEmit && vite build",
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && vite build",
     "preview": "vite preview --host"
   },
   "dependencies": {
